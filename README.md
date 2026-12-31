@@ -1,17 +1,14 @@
-# DAN 360 Digital Identity · v7.0.0
-## Publish to GitHub Pages
-1. Extract this ZIP. Create/open your desired public GitHub repository.
-2. Upload **all the extracted files, including .nojekyll**, directly into the repository root (not an extra enclosing folder). Commit.
-3. Under repository Settings > Pages, choose Deploy from a branch, main (or your branch), / (root), and Save.
-4. Open the Pages URL once deployed. No build step or login is required for visitors.
-5. In the Android app, unlock the owner workspace and set the hosted HTTPS URL. The public website detects its own URL.
-6. Optional: edit config.js siteUrl and complete Supabase setup using the separate source archive if you want remotely managed public entries and optional live AI. No secrets in config.js.
-7. Public repository data is fetched only when requested from the public GitHub API; rate limits and connectivity may affect it.
-8. On supported mobile browsers select Install app/Add to Home Screen. The PWA caches the bundled public portfolio and PDFs; live GitHub, online AI and cloud entries require internet.
-9. For updated releases, change the CACHE version in sw.js before publishing. Publish complete file sets together; the update screen lets users apply a waiting worker.
-10. SEO: metadata and Person structured data included. For a known URL, add an absolute canonical URL and sitemap if desired; indexing is not guaranteed.
+# DAN 360 Digital Identity — v7.1
+## Update your existing GitHub Pages website
+1. Extract the website ZIP to a folder.
+2. Open https://github.com/danoty/eng_danotieno and upload **all files inside the extracted folder** directly to the repository root. Replace matching files, add new files, and include the hidden .nojekyll file if possible. Do not upload the ZIP or a containing folder.
+3. Commit the changes to the current Pages branch (normally main). Keep Settings > Pages configured for the root.
+4. Once deployment finishes, visit https://danoty.github.io/eng_danotieno/. The Gerotech company page will be at https://danoty.github.io/eng_danotieno/gerotech.html.
+5. If the previous version is cached, refresh the website or use Innovation > Website & updates.
+6. For search visibility, verify the Pages URL-prefix property in Google Search Console, submit https://danoty.github.io/eng_danotieno/sitemap.xml and request indexing. Search inclusion and ranking are not guaranteed.
+7. Optional: configure the existing Supabase integration using the source project and its backend setup instructions. No secrets in config.js.
+8. On supported mobile browsers use Install app/Add to Home Screen. The PWA caches bundled public content; live GitHub, online AI, and cloud entries need internet and configuration.
+9. The updated Android APK is downloadable from Innovation > Website & updates. Its default website is the hosted portfolio URL; existing saved settings may take precedence.
 ## Privacy
-The site intentionally includes the profile photo and business contact details in the public CV. Review the contents before uploading. Do not publish private evidence, identifiers or credentials, keys, or the Android project.
-The website's public content is read-only by default. The optional backend needs configuration and administration; instructions are in the separate source archive.
+This website intentionally includes the owner's public photo, qualifications, experience and business contact details. Review before uploading. Do not publish private evidence, identifiers, passwords, tokens or signing keys. The site is read-only to visitors by default. Manually install the APK only if you trust its source.
 
-The website includes the signed native APK, downloadable from Innovation > Website & updates > Get Android APK. This is manual installation, not Play Store distribution. APK signing identity matches version 6; review the requested Android install prompt before accepting.

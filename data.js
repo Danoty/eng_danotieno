@@ -3,16 +3,19 @@ const profile={
  summary:"I build, secure and support technology that makes institutions work better. My journey spans enterprise infrastructure, humanitarian ICT, cybersecurity, business applications, digital transformation and technical training.",
  email:"danoty1989@gmail.com",phone:"+254 717 678 055",linkedin:"linkedin.com/in/daniel-otieno-5ab05846",
  education:[
- ["MSc • ICT Security and Audit","JOOUST • Completed"],
- ["BSc • Computer Security and Forensics","Completed in 2016"],
- ["Diploma • Linux Engineering for IT Applications","Completed"],
- ["Diploma • Information Communication Technology","Completed"]
+ ["MSc • ICT Security and Audit","Jaramogi Oginga Odinga University of Science and Technology"],
+ ["BSc • Computer Security and Forensics","Bachelor of Science"],
+ ["Diploma • Linux Engineering for IT Applications","Linux & systems engineering"],
+ ["Diploma • Information Communication Technology","Information technology"]
  ],
  roles:[
  {year:"Oct 2024—Present",title:"Senior Systems & Network Administrator",org:"JOOUST",mode:"Full time",desc:"Enterprise infrastructure, system and network administration, cybersecurity, business applications and service delivery for 300+ staff and users. Implemented ICT service management and ticketing; supporting digital transformation and business continuity."},
  {year:"May 2023—Present",title:"Information Technology Specialist",org:"Stawisha Africa Initiative",mode:"Part-time consultancy",desc:"ICT advisory, technical assistance, digital adoption, cybersecurity and governance for community programmes."},
+ {"year": "Aug 2023–Aug 2024", "title": "Research Assistant – JOOUST Gender Digital Divide Research", "org": "VLIR-UOS", "mode": "Contract", "desc": "Contributed to the JOOUST Gender Digital Divide research engagement in Kenya. Research support and digital inclusion experience, alongside ICT and asset management."},
  {year:"May 2021—Sep 2024",title:"Information Technology Officer",org:"USAID Boresha Jamii",mode:"Full time",desc:"Delivered ICT services across more than 10 project locations in western Kenya. Supported Microsoft 365, Dynamics 365, networks, data centre services, health information systems and user capacity building."},
+ {"year": "Feb 2021–Dec 2022", "title": "Member, Board of Trustees", "org": "Internet Society (Kenya)", "mode": "Full time", "desc": "Board of Trustees service with Internet Society Kenya in Nairobi, contributing professional governance, contract negotiation and problem-solving experience."},
  {year:"2014—2020",title:"ICT Support & Security Specialist",org:"Sumo Enterprise Solutions Ltd",mode:"Consultancy",desc:"Supported client Windows/Linux environments, servers, network security, VPNs, firewalls and performance investigations."},
+ {"year": "Feb 2014–May 2014", "title": "Intern – Associate Maintenance Engineer (ICT and Data)", "org": "IGAD Climate Prediction and Applications Centre (ICPAC)", "mode": "Internship", "desc": "ICT and data maintenance engineering internship in Nairobi, with exposure to customer support and enterprise systems."},
  {year:"Feb 2011—Apr 2021",title:"ICT Technician & Systems Support",org:"JOOUST",mode:"Full time",desc:"Supported institutional systems, networks, Windows environments, technology upgrades, end users and ICT training."}
  ],
  impact:[["15+","Years in ICT"],["5,000+","Users supported across my career"],["10+","Project locations"],["35%+","Service efficiency improvement"],["99%+","Reported WAN uptime"],["60%+","Cyber incident reduction"]],
@@ -58,8 +61,65 @@ const projects=[
  {id:"bondo",title:"Bondo Watch",category:"Community",status:"Concept / prototype",year:"Nov 2026",org:"Community safety",mark:"BW",summary:"A community reporting platform concept.",details:"Explored a local safety reporting app/site for sharing insecurity concerns and community updates. No live emergency service or public deployment is claimed.",stack:["Web app","Community reporting"]},
  {id:"bikers",title:"BIKERS 254",category:"Community",status:"In development",year:"Dec 2026",org:"Rider community",mark:"BK",summary:"Non-commercial rider community Android app.",details:"Built an Android prototype with regional rider updates, chat and issue reporting concepts. A Supabase setup script exists; live backend connectivity and deployment require configuration.",stack:["Android","Supabase","Community"]},
  {id:"thiongo",title:"Eng. Thiong’o Report Generator",category:"Business Systems",status:"Pilot / prototype",year:"Dec 2026",org:"Construction reporting",mark:"ET",summary:"Data-entry and automated contractor progress reports.",details:"Built an Android report-generator prototype for entering project data and producing contractor reports, including weather information.",stack:["Android","Report automation"]},
- {id:"research",title:"MSc Research — ICT Security & Audit",category:"Research",status:"Ongoing",year:"2026",org:"JOOUST",mark:"MS",summary:"Coursework completed; research direction under development.",details:"Exploring an empirical, security and audit-focused research approach using open-source methods and existing data. Final topic and research findings are not represented as completed.",stack:["ICT audit","Cybersecurity","Research"]},
+ {id:"research",title:"MSc in ICT Security & Audit",category:"Research",status:"Academic qualification",year:"Postgraduate qualification",org:"JOOUST",mark:"MS",summary:"Postgraduate studies in ICT Security and Audit.",details:"Academic foundation in ICT security, audit, governance and research methods. Specific thesis findings are not claimed.",stack:["ICT audit","Cybersecurity","Research"]},
  {id:"forensics",title:"AI-Assisted Forensics Learning Project",category:"Research",status:"Concept / prototype",year:"2026",org:"Student project support",mark:"AI",summary:"Forensics-focused sorting and automated report workflow.",details:"Explored an educational web simulation with AI-assisted sorting and PDF reporting. This is a project concept/prototype, not a validated forensic investigation product.",stack:["AI","Web simulation","PDF"]},
  {id:"stipa",title:"ICT Advisory & Vendor Support",category:"Health & Development",status:"Delivered / supported",year:"Consultancy",org:"STIPA Kenya",mark:"IT",summary:"Technical and vendor-related ICT support.",details:"Provided ICT-related vendor support and technical assistance for organisational operations.",stack:["ICT support","Vendor coordination"]},
  {id:"stawisha",title:"Digital Adoption & ICT Advisory",category:"Health & Development",status:"Ongoing",year:"2023–present",org:"Stawisha Africa Initiative",mark:"SA",summary:"ICT capacity building, governance and technical assistance.",details:"Part-time ICT consultancy supporting digital technologies, cybersecurity improvements, governance and programme users.",stack:["ICT governance","Training","Advisory"]}
+];
+
+// Certificates reported by Daniel via his professional profile; no credential identifiers supplied.
+profile.certificates=[
+  {
+    "issuer": "Computer Pride",
+    "title": "Microsoft Dynamics 365 Business Central Functional Consultant",
+    "grade": "Excellent",
+    "topics": [
+      "Configure Microsoft Dynamics 365 Business Central",
+      "Core functionality and modules",
+      "Role centres, insights, cues, action tiles, reports and charts",
+      "Power Platform extensions",
+      "Financial management",
+      "Support management",
+      "Asset management"
+    ]
+  },
+  {
+    "issuer": "Charles Sturt University",
+    "title": "CISSP Security",
+    "grade": "",
+    "topics": [
+      "Access control",
+      "Application security",
+      "Business continuity and disaster recovery",
+      "Cryptography",
+      "Information security and risk management",
+      "Legal, regulations, compliance and investigations",
+      "Operations security",
+      "Physical security",
+      "Security architecture and design",
+      "Telecommunications and network security"
+    ],
+    "note": "Training certificate; not an assertion of ISC2 CISSP certification."
+  },
+  {
+    "issuer": "Charles Sturt University",
+    "title": "IT Basic Fundamentals",
+    "grade": "",
+    "topics": [
+      "IT concepts",
+      "Networking and cybersecurity",
+      "Computer network operations",
+      "Asset management"
+    ]
+  },
+  {
+    "issuer": "Charles Sturt University",
+    "title": "Detecting and Defending against Cyber Threats",
+    "grade": "100",
+    "topics": [
+      "Detecting and defending against cyber threats",
+      "Defence strategies",
+      "Asset management"
+    ]
+  }
 ];
