@@ -13,10 +13,12 @@ const profile={
  {year:"May 2023—Present",title:"Information Technology Specialist",org:"Stawisha Africa Initiative",mode:"Part-time consultancy",desc:"ICT advisory, technical assistance, digital adoption, cybersecurity and governance for community programmes."},
  {"year": "Aug 2023–Aug 2024", "title": "Research Assistant – JOOUST Gender Digital Divide Research", "org": "VLIR-UOS", "mode": "Contract", "desc": "Contributed to the JOOUST Gender Digital Divide research engagement in Kenya. Research support and digital inclusion experience, alongside ICT and asset management."},
  {year:"May 2021—Sep 2024",title:"Information Technology Officer",org:"USAID Boresha Jamii",mode:"Full time",desc:"Delivered ICT services across more than 10 project locations in western Kenya. Supported Microsoft 365, Dynamics 365, networks, data centre services, health information systems and user capacity building."},
- {"year": "Feb 2021–Dec 2022", "title": "Member, Board of Trustees", "org": "Internet Society (Kenya)", "mode": "Full time", "desc": "Board of Trustees service with Internet Society Kenya in Nairobi, contributing professional governance, contract negotiation and problem-solving experience."},
  {year:"2014—2020",title:"ICT Support & Security Specialist",org:"Sumo Enterprise Solutions Ltd",mode:"Consultancy",desc:"Supported client Windows/Linux environments, servers, network security, VPNs, firewalls and performance investigations."},
  {"year": "Feb 2014–May 2014", "title": "Intern – Associate Maintenance Engineer (ICT and Data)", "org": "IGAD Climate Prediction and Applications Centre (ICPAC)", "mode": "Internship", "desc": "ICT and data maintenance engineering internship in Nairobi, with exposure to customer support and enterprise systems."},
  {year:"Feb 2011—Apr 2021",title:"ICT Technician & Systems Support",org:"JOOUST",mode:"Full time",desc:"Supported institutional systems, networks, Windows environments, technology upgrades, end users and ICT training."}
+ ],
+ leadership:[
+ {"year": "Feb 2021–Dec 2022", "title": "Member, Board of Trustees", "org": "Internet Society (Kenya)", "mode": "Board service", "desc": "Served on the Board of Trustees of Internet Society Kenya, contributing to professional governance, contract negotiation and problem-solving."}
  ],
  impact:[["15+","Years in ICT"],["5,000+","Users supported across my career"],["10+","Project locations"],["35%+","Service efficiency improvement"],["99%+","Reported WAN uptime"],["60%+","Cyber incident reduction"]],
  skills:[
@@ -72,7 +74,7 @@ profile.certificates=[
   {
     "issuer": "Computer Pride",
     "title": "Microsoft Dynamics 365 Business Central Functional Consultant",
-    "grade": "Excellent",
+
     "topics": [
       "Configure Microsoft Dynamics 365 Business Central",
       "Core functionality and modules",
@@ -86,7 +88,7 @@ profile.certificates=[
   {
     "issuer": "Charles Sturt University",
     "title": "CISSP Security",
-    "grade": "",
+
     "topics": [
       "Access control",
       "Application security",
@@ -104,7 +106,7 @@ profile.certificates=[
   {
     "issuer": "Charles Sturt University",
     "title": "IT Basic Fundamentals",
-    "grade": "",
+
     "topics": [
       "IT concepts",
       "Networking and cybersecurity",
@@ -115,7 +117,7 @@ profile.certificates=[
   {
     "issuer": "Charles Sturt University",
     "title": "Detecting and Defending against Cyber Threats",
-    "grade": "100",
+
     "topics": [
       "Detecting and defending against cyber threats",
       "Defence strategies",
